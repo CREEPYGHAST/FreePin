@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小窗解限 · FreePin</string>
+    <string name="module_description">解除澎湃 OS 4 小窗黑名单与尺寸限制。普通小窗和迷你小窗贴边后保持前台，并在贴边期间防止小米冻结服务冻结应用。启用或更新后请重启手机。</string>
+    <color name="icon_background">#123751</color>
+</resources>
